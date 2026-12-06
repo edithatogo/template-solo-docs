@@ -12,3 +12,4 @@ jobs:
       contents: read
     with:
       enforce_ai: false
+      qualify_archive: true
